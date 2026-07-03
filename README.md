@@ -1,0 +1,1 @@
+Работа с базой данных NorthWind в MS SQL Server через Python
